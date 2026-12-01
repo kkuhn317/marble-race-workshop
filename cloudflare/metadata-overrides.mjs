@@ -365,6 +365,12 @@ export const metadataOverrides = new Map([
     {
       "AuthorName": "SAGYT"
     }
+  ],
+  [
+    10058,
+    {
+      "Version": "1.5.3"
+    }
   ]
 ]);
 
