@@ -371,6 +371,13 @@ export const metadataOverrides = new Map([
     {
       "Version": "1.5.3"
     }
+  ],
+  [
+    10059,
+    {
+      "AuthorName": "merku",
+      "Description": "In this level, you will see an exhibition comparing \"abandoned\" enemies to \"factory-new\" enemies. There are two goals available, and you can choose one to pursue along the designated path. The differences between the \"abandoned\" and \"factory-new\" versions lie in their functionality, physical state, and textures. Good Luck!\nIf possible, I want to remake another creator's level into an abandoned style, if anyone is willing to give permission for me to remake a certain level, contact me on discord (merku)."
+    }
   ]
 ]);
 
