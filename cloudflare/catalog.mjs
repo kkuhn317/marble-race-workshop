@@ -22146,6 +22146,24 @@ export const items = [
                  ],
         "Downloads":  0,
         "Rating":  0
+    },
+    {
+        "Id":  10059,
+        "Name":  "Abandoned VS Factory New (Expo)",
+        "ResourceType":  0,
+        "TimeStamp":  1796773704,
+        "AuthorId":  0,
+        "AuthorName":  "merku (Original Author)",
+        "PreviewUri":  "/previews/abandoned-vs-factory-new-expo-10059-1796773704.png",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/abandoned-vs-factory-new-expo-10059-1796773704.zip",
+        "Description":  "In this level, you will see an exhibition comparing \"abandoned\" enemies to \"factory-new\" enemies. There are two goals available, and you can choose one to pursue along the designated path. The differences between the \"abandoned\" and \"factory-new\" versions lie in their functionality, physical state, and textures. Good Luck!\r\nIf possible, I want to remake another creator\u0027s level into an abandoned style, if anyone is willing to give permission for me to remake a certain level, contact me on discord (merku).",
+        "PayloadLength":  6867666,
+        "Version":  "1.4.17",
+        "Tags":  [
+                     "level"
+                 ],
+        "Downloads":  0,
+        "Rating":  0
     }
 ];
 
