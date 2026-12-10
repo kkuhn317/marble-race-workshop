@@ -21969,16 +21969,16 @@
     },
     {
         "Id":  10049,
-        "Name":  "BMR1 Menu Remake",
+        "Name":  "BMR1 menu remake V1.1 (new)",
         "ResourceType":  0,
-        "TimeStamp":  1795641286,
+        "TimeStamp":  1796932877,
         "AuthorId":  0,
         "AuthorName":  "Daniel",
-        "PreviewUri":  "/previews/bmr1-menu-remake-10049-1795641286.png",
-        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/bmr1-menu-remake-10049-1795641286.zip",
-        "Description":  "",
-        "PayloadLength":  902959,
-        "Version":  "1.5.3",
+        "PreviewUri":  "/previews/bmr1-menu-remake-v1-1-new-10049-1796932877.png",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/bmr1-menu-remake-v1-1-new-10049-1796932877.zip",
+        "Description":  "An BMR1 fan menu for celebrating 5 years of braycoe´s marble racing",
+        "PayloadLength":  843031,
+        "Version":  "1.6.4",
         "Tags":  [
                      "level"
                  ],
