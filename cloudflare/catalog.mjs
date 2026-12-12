@@ -22218,6 +22218,24 @@ export const items = [
                  ],
         "Downloads":  0,
         "Rating":  0
+    },
+    {
+        "Id":  10063,
+        "Name":  "Mini Course of Challenges and Puzzles",
+        "ResourceType":  0,
+        "TimeStamp":  1797095416,
+        "AuthorId":  0,
+        "AuthorName":  "Gavin",
+        "PreviewUri":  "/previews/mini-course-of-challenges-and-puzzles-10063-1797095416.jpg",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/mini-course-of-challenges-and-puzzles-10063-1797095416.zip",
+        "Description":  "Yet again, another course for you to beat! Qualify Time: 1:10",
+        "PayloadLength":  3389711,
+        "Version":  "1.5.3",
+        "Tags":  [
+                     "level"
+                 ],
+        "Downloads":  0,
+        "Rating":  0
     }
 ];
 
