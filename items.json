@@ -22272,5 +22272,23 @@
                  ],
         "Downloads":  0,
         "Rating":  0
+    },
+    {
+        "Id":  10066,
+        "Name":  "Mountain Race",
+        "ResourceType":  0,
+        "TimeStamp":  1797358522,
+        "AuthorId":  0,
+        "AuthorName":  "MagnumTheGreat",
+        "PreviewUri":  "/previews/mountain-race-10066-1797358522.jpg",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/mountain-race-10066-1797358522.zip",
+        "Description":  "in this next stage of your adventure you find yourself in the mountains. these mountains are inhabited by bowling balls so be cautious!",
+        "PayloadLength":  30061,
+        "Version":  "1.6.9",
+        "Tags":  [
+                     "level"
+                 ],
+        "Downloads":  0,
+        "Rating":  0
     }
 ]
