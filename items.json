@@ -22290,5 +22290,23 @@
                  ],
         "Downloads":  0,
         "Rating":  0
+    },
+    {
+        "Id":  10067,
+        "Name":  "Build your own pinball machine",
+        "ResourceType":  0,
+        "TimeStamp":  1797456428,
+        "AuthorId":  0,
+        "AuthorName":  "Daniel",
+        "PreviewUri":  "/previews/build-your-own-pinball-machine-10067-1797456428.jpg",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/build-your-own-pinball-machine-10067-1797456428.zip",
+        "Description":  "Build your own pinball machine (ONLY PC) !",
+        "PayloadLength":  37167,
+        "Version":  "1.6.9",
+        "Tags":  [
+                     "level"
+                 ],
+        "Downloads":  0,
+        "Rating":  0
     }
 ]
