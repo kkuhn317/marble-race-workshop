@@ -22326,5 +22326,41 @@
                  ],
         "Downloads":  0,
         "Rating":  0
+    },
+    {
+        "Id":  10069,
+        "Name":  "Default pinball machine",
+        "ResourceType":  0,
+        "TimeStamp":  1797542878,
+        "AuthorId":  0,
+        "AuthorName":  "Daniel",
+        "PreviewUri":  "/previews/default-pinball-machine-10069-1797542878.jpg",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/default-pinball-machine-10069-1797542878.zip",
+        "Description":  "An normal pinball machine for warming up!",
+        "PayloadLength":  40860,
+        "Version":  "1.6.9",
+        "Tags":  [
+                     "level"
+                 ],
+        "Downloads":  0,
+        "Rating":  0
+    },
+    {
+        "Id":  10070,
+        "Name":  "Cosmic Dreams",
+        "ResourceType":  0,
+        "TimeStamp":  1797542889,
+        "AuthorId":  0,
+        "AuthorName":  "BraycoeYT, SAGYT",
+        "PreviewUri":  "/previews/cosmic-dreams-10070-1797542889.png",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/cosmic-dreams-10070-1797542889.zip",
+        "Description":  "Cosmic Dreams has finally been dethroned after... but wait, that\u0027s not a thing. Music: Pokémon Super Mystery Dungeon OST - Echoes of the Mystical Forest. Nerfed By SAGYT",
+        "PayloadLength":  6418830,
+        "Version":  "1.5.3",
+        "Tags":  [
+                     "level"
+                 ],
+        "Downloads":  0,
+        "Rating":  0
     }
 ]
