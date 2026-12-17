@@ -22308,5 +22308,23 @@
                  ],
         "Downloads":  0,
         "Rating":  0
+    },
+    {
+        "Id":  10068,
+        "Name":  "Hamsterball\u0027t V10.2",
+        "ResourceType":  2,
+        "TimeStamp":  1797531276,
+        "AuthorId":  0,
+        "AuthorName":  "krystianczepczor21",
+        "PreviewUri":  "/previews/hamsterball-t-v10-2-10068-1797531276.png",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/hamsterball-t-v10-2-10068-1797531276.zip",
+        "Description":  "Kacper SAGYT",
+        "PayloadLength":  45905182,
+        "Version":  "1.6.9",
+        "Tags":  [
+                     "campaign"
+                 ],
+        "Downloads":  0,
+        "Rating":  0
     }
 ]
