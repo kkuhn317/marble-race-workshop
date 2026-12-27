@@ -1,5 +1,5 @@
-export const featuredItemId = 707;
-export const featuredPreviewUri = "/featured/item-707.png";
+export const featuredItemId = 1281;
+export const featuredPreviewUri = "/featured/item-1281.png";
 
 export const featuredHistory = [
   {
@@ -61,6 +61,10 @@ export const featuredHistory = [
   {
     "ItemId": 707,
     "FeaturedAt": "2026-12-21T21:42:45.208Z"
+  },
+  {
+    "ItemId": 1281,
+    "FeaturedAt": "2026-12-27T20:10:16.726Z"
   }
 ];
 
