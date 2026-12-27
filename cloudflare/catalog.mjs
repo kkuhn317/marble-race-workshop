@@ -22416,6 +22416,26 @@ export const items = [
                  ],
         "Downloads":  0,
         "Rating":  0
+    },
+    {
+        "Id":  10074,
+        "Name":  "Hamsterball V 2.4.2 but it has low gravity",
+        "ResourceType":  2,
+        "TimeStamp":  1798401664,
+        "AuthorId":  0,
+        "AuthorName":  "BookwormKevin, SAGYT, CTMFF, Daniel",
+        "PreviewUri":  "/previews/hamsterball-v-2-4-2-but-it-has-low-gravity-10074-1798401664.png",
+        "PayloadUri":  "https://content.marble.kevin-kuhn.dev/payloads/hamsterball-v-2-4-2-but-it-has-low-gravity-10074-1798401664.zip",
+        "Description":  "This campaign includes ALL of the levels in the original Hamsterball game! The medal times are mostly the same from Hamsterball (with secret medal times added!), but the arena unlock locations are different and it has low gravity!",
+        "PayloadLength":  38856453,
+        "Version":  "1.6.11",
+        "Tags":  [
+                     "Hamsterball",
+                     "Campaign",
+                     "Recreation"
+                 ],
+        "Downloads":  0,
+        "Rating":  0
     }
 ];
 
